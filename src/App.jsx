@@ -1,4 +1,4 @@
-import WaterSurface from "./WaterSurface";
+import WaterSurface from "../WaterSurface";
 import { useEffect, useState } from "react";
 import "./index.css";
 
