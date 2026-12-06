@@ -1,3 +1,4 @@
+import WaterSurface from "./WaterSurface";
 import { useEffect, useState } from "react";
 import "./index.css";
 
@@ -74,6 +75,7 @@ function Home() {
       <div className="cursor-glow" style={{ left: cursor.x, top: cursor.y }} />
       <section className="hero">
         <div className="hero-bg" />
+                <WaterSurface />
         <nav className="nav">
           <a className="logo" href="#top">AMAN<span>.</span></a>
           <div className="nav-links">
