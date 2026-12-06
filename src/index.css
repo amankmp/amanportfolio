@@ -105,3 +105,8 @@
  .hero-visual{height:390px}
  .title-electric{gap:.14em}
 }
+
+/* Pointer-driven water surface for the hero. */
+.water-surface{position:absolute;z-index:1;inset:0;width:100%;height:100%;display:block;pointer-events:none;opacity:.9}
+.water-surface--fallback{background:radial-gradient(ellipse at 72% 44%,rgba(255,190,120,.18),transparent 32%),linear-gradient(150deg,rgba(42,10,17,.18),transparent 50%,rgba(255,125,85,.1));mix-blend-mode:screen}
+.scroll-line{z-index:2}
